@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="game_background">#000000</color>
+    <color name="grid_line">#333333</color>
+    <color name="block_i">#00f0f0</color>
+    <color name="block_j">#0000f0</color>
+    <color name="block_l">#f0a000</color>
+    <color name="block_o">#f0f000</color>
+    <color name="block_s">#00f000</color>
+    <color name="block_t">#a000f0</color>
+    <color name="block_z">#f00000</color>
+</resources>
