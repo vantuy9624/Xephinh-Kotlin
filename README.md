@@ -12,9 +12,6 @@ Một game xếp hình viết bằng Kotlin + Android Studio, có tính năng:
 - Android Studio
 - SQLite
 
-## 📸 Hình ảnh minh họa
-*(có thể chèn screenshot)*
-
 ## 🏆 Tác giả
 - Họ tên: [Vũ Văn Túy]
 - Email: [vuvantuy9a1@gmail.com]
